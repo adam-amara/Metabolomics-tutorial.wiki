@@ -19,9 +19,10 @@ Experimentally measured masses are rarely exactly the same as a proposed molecul
 **Monoisotopic Ion:** The ion containing only the most abundant isotopes. (also called the principal ion).            
 
 ### Terms realted to mass
-**Nominal Ion Mass:** The mass of an ion containing the most abundant isotopes, calculated with nominal atomic weights.          
 
-**Monoisotopic Ion Mass:** The mass of an ion containing the most abundant isotopes, calculated with exact atomic weights.          
+**Nominal Mass:**  Mass of a molecular ion or molecule calculated using the isotope mass of **the most abundant constituent element isotope of each element** rounded to the nearest integer value and multiplied by the number of atoms of each element.      
+
+**Monoisotopic Ion Mass:** Exact mass of an ion or molecule calculated using the mass of the **most abundant isotope of each element**.
 
 **Average Mass:** The mass of a particle or molecule of given empirical formula calculated using atomic weights for each element.          
 
