@@ -35,3 +35,5 @@ Note: The abbreviation **amu for atomic mass unit is deprecated**
 
 The term product ion is recommended in place of daughter ion and precursor ion in place of parent ion. 
 
+[Reference](http://www.mssj.jp/glossary/8507x1515.pdf)
+
