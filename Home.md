@@ -4,4 +4,4 @@
 
 To get started have a look at this online course:
 https://www.ebi.ac.uk/training-beta/online/courses/metabolomics-introduction/
-![](https://github.com/adam-amara/Metabolomics-tutorial/blob/main/images/Metabololomics%20EBI%20course.png)
+![https://www.ebi.ac.uk/training-beta/online/courses/metabolomics-introduction/](https://github.com/adam-amara/Metabolomics-tutorial/blob/main/images/Metabololomics%20EBI%20course.png)
